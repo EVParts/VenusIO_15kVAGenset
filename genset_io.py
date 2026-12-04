@@ -112,56 +112,56 @@ RELAYS = {
     "off_button_led": {
         "name": "Off Button LED",
         "group": "LEDs",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "on_button_led": {
         "name": "On Button LED",
         "group": "LEDs",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "charge_button_led": {
         "name": "ChargeOnly Button LED",
         "group": "LEDs",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "bms_wake": {
         "name": "BMS Wake Signal",
         "group": "BMS",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "dse_remote_start": {
         "name": "DSE Remote Start",
         "group": "Genset",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "dse_lock_keypad_mode": {
         "name": "DSE Lock Keypad Mode Request",
         "group": "Genset",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
     "earth_leakage_reset": {
         "name": "Earth Leakage Reset",
         "group": "Genset",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": False
     },
     "reverse_power_detection": {
         "name": "Reverse Power Detection Signal",
         "group": "Genset",
-        "show_in_local": False,
+        "show_in_local": True,
         "show_in_vrm": True,
         "disable_control": True
     },
